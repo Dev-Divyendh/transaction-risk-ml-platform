@@ -1,0 +1,13 @@
+from collections.abc import Sequence
+from typing import Self
+
+import numpy as np
+import pandas as pd
+from numpy.typing import NDArray
+
+class Pipeline:
+    named_steps: dict[str, object]
+    def __init__(self, steps: Sequence[tuple[str, object]]) -> None: ...
+    def fit(self, X: pd.DataFrame, y: NDArray[np.int64]) -> Self: ...
+    def decision_function(self, X: pd.DataFrame) -> NDArray[np.float64]: ...
+    def predict_proba(self, X: pd.DataFrame) -> NDArray[np.float64]: ...

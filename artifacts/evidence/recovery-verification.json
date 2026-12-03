@@ -1,0 +1,10 @@
+{
+  "all_decision_cutoffs_exact": true,
+  "all_four_validation_AP_and_cost_exact": true,
+  "frozen_model_version": "RandomForest-8c80e5f3a4d0",
+  "held_out_score_cache": "regenerated from feature-only input with the same frozen model",
+  "holdout_aggregates": "restored from original recorded run; no threshold/model selection on holdout",
+  "identical_to_original_version": true,
+  "model_sha256": "5393fb23aae3aab1cc9b5887a9f74da2243036b17441f0086ea2929ac5f51056",
+  "original_evaluation_exact_timestamp": "unavailable after workspace reset"
+}

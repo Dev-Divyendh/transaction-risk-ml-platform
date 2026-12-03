@@ -1,0 +1,9 @@
+{
+  "authors": "Worldline and ULB Machine Learning Group; Dal Pozzolo, Caelen, Bontempi",
+  "bytes": 73231184,
+  "licence": "Public (OpenML licence field)",
+  "name": "OpenML creditcard v1 (1597)",
+  "obtained_utc": "2026-11-18T16:39:32.444599+00:00",
+  "sha256": "b7efcb35a428bbe22347a05d2437d9177bab07ce61e51214a17bec584ad9496d",
+  "url": "https://data.openml.org/datasets/0000/1597/dataset_1597.pq"
+}

@@ -1,0 +1,8 @@
+{
+  "health_http": 200,
+  "accepted_transactions": 8,
+  "decision_and_id_matches": 8,
+  "max_abs_probability_delta_vs_csv": 1.1102230246251565e-16,
+  "extra_target_http": 422,
+  "model_version": "RandomForest-8c80e5f3a4d0"
+}

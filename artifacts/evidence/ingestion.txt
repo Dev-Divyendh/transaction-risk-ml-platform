@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-18T16:39:35.328285+00:00",
+  "dataset_version": "creditcard-v1-time-grouped-v1-b7efcb35a428bbe2",
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "hashes": {
+    "test.parquet": "575f6971eed19c78b538ed692764d497d7693671f0b96ad816ad1d662b483037",
+    "train.parquet": "116cfaafb7202e577f231503756ab275449e96105a45131c918a5c3011e313ff",
+    "validation.parquet": "33fffdea78d329dd5230b7e6dcaa542fe283e2011dd8aa973cc92eed9fbeec37"
+  },
+  "raw_sha256": "b7efcb35a428bbe22347a05d2437d9177bab07ce61e51214a17bec584ad9496d",
+  "split": {
+    "test": {
+      "first_second": 145248,
+      "last_second": 172792,
+      "rows": 56962
+    },
+    "train": {
+      "first_second": 0,
+      "last_second": 120395,
+      "rows": 170882
+    },
+    "validation": {
+      "first_second": 120396,
+      "last_second": 145247,
+      "rows": 56963
+    }
+  }
+}

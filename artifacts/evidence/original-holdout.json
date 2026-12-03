@@ -1,0 +1,112 @@
+{
+  "model_version": "RandomForest-8c80e5f3a4d0",
+  "test": {
+    "average_precision": 0.7953132642456794,
+    "brier": 0.0004399536370951326,
+    "cost": 441,
+    "cost_per_10000": 77.42003440890419,
+    "f1": 0.7785234899328859,
+    "fn": 17,
+    "fp": 16,
+    "mean_probability": 0.0016963670267333664,
+    "positive_rate": 0.0012991116884940837,
+    "positives": 75,
+    "precision": 0.7837837837837838,
+    "prevalence": 0.001316667251852112,
+    "recall": 0.7733333333333333,
+    "roc_auc": 0.9502351445262832,
+    "rows": 56962,
+    "tn": 56871,
+    "tp": 58
+  },
+  "action_counts": {
+    "approve": 56888,
+    "high_risk": 61,
+    "manual_review": 13
+  },
+  "latency": {
+    "batch_rows": 512,
+    "median_ms": 2.894989,
+    "p95_ms": 3.9409457999999993,
+    "repetitions": 15
+  },
+  "native_probability_brier": 0.0006050051061654042,
+  "all_approve_cost": 1875,
+  "all_alert_cost": 56887,
+  "reliability": {
+    "ece": 0.0008913869145156744,
+    "bins": [
+      {
+        "lower": 0,
+        "upper": 0.001,
+        "n": 45283,
+        "predicted": 0.000003236842906520455,
+        "observed": 0.00011041671267363028
+      },
+      {
+        "lower": 0.001,
+        "upper": 0.005,
+        "n": 9832,
+        "predicted": 0.0024954947522761698,
+        "observed": 0.0006102522375915378
+      },
+      {
+        "lower": 0.005,
+        "upper": 0.01,
+        "n": 1070,
+        "predicted": 0.007986205261521767,
+        "observed": 0.001869158878504673
+      },
+      {
+        "lower": 0.01,
+        "upper": 0.05,
+        "n": 652,
+        "predicted": 0.016560286726547833,
+        "observed": 0.0015337423312883436
+      },
+      {
+        "lower": 0.05,
+        "upper": 0.1,
+        "n": 44,
+        "predicted": 0.06704374132780616,
+        "observed": 0.045454545454545456
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.25,
+        "n": 20,
+        "predicted": 0.168682220118684,
+        "observed": 0.15
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "n": 15,
+        "predicted": 0.41538547178974017,
+        "observed": 0.7333333333333333
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.75,
+        "n": 10,
+        "predicted": 0.6534735933075689,
+        "observed": 0.9
+      },
+      {
+        "lower": 0.75,
+        "upper": 0.9,
+        "n": 10,
+        "predicted": 0.8389910624343555,
+        "observed": 1
+      },
+      {
+        "lower": 0.9,
+        "upper": 1,
+        "n": 26,
+        "predicted": 0.9663321532488757,
+        "observed": 1
+      }
+    ]
+  },
+  "provenance": "Numerical results and latency transcribed from the completed pre-reset holdout command output. Figures and per-row predictions were subsequently restored with the identical content-derived model version."
+}

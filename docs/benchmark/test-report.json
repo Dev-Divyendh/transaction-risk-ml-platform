@@ -1,0 +1,119 @@
+{
+  "action_counts": {
+    "approve": 56888,
+    "high_risk": 61,
+    "manual_review": 13
+  },
+  "all_alert_cost": 56887,
+  "all_approve_cost": 1875,
+  "evaluated_utc": null,
+  "freeze_sha256": "3caaf5d90b915a0c771be26edeb8ddcfc50e4bef068144fd1a786a9576a8cbf4",
+  "hashes": {
+    "holdout.png": "703e40f6aee0ba7a3bf8efbf9c0e8526e523b763ae5a39144cdde710370c233e",
+    "test-scores.parquet": "7ab9a46db2881c3ce1dbb810353bef803896ef2ab5d2b827da8f92f8800c7096"
+  },
+  "latency": {
+    "batch_rows": 512,
+    "median_ms": 2.894989,
+    "p95_ms": 3.9409457999999993,
+    "repetitions": 15
+  },
+  "model_version": "RandomForest-8c80e5f3a4d0",
+  "native_probability_brier": 0.0006050051061654042,
+  "provenance": "Numerical results and latency transcribed from the completed pre-reset holdout command output. Figures and per-row predictions were subsequently restored with the identical content-derived model version.",
+  "reliability": {
+    "bins": [
+      {
+        "lower": 0,
+        "n": 45283,
+        "observed": 0.00011041671267363028,
+        "predicted": 3.236842906520455e-06,
+        "upper": 0.001
+      },
+      {
+        "lower": 0.001,
+        "n": 9832,
+        "observed": 0.0006102522375915378,
+        "predicted": 0.0024954947522761698,
+        "upper": 0.005
+      },
+      {
+        "lower": 0.005,
+        "n": 1070,
+        "observed": 0.001869158878504673,
+        "predicted": 0.007986205261521767,
+        "upper": 0.01
+      },
+      {
+        "lower": 0.01,
+        "n": 652,
+        "observed": 0.0015337423312883436,
+        "predicted": 0.016560286726547833,
+        "upper": 0.05
+      },
+      {
+        "lower": 0.05,
+        "n": 44,
+        "observed": 0.045454545454545456,
+        "predicted": 0.06704374132780616,
+        "upper": 0.1
+      },
+      {
+        "lower": 0.1,
+        "n": 20,
+        "observed": 0.15,
+        "predicted": 0.168682220118684,
+        "upper": 0.25
+      },
+      {
+        "lower": 0.25,
+        "n": 15,
+        "observed": 0.7333333333333333,
+        "predicted": 0.41538547178974017,
+        "upper": 0.5
+      },
+      {
+        "lower": 0.5,
+        "n": 10,
+        "observed": 0.9,
+        "predicted": 0.6534735933075689,
+        "upper": 0.75
+      },
+      {
+        "lower": 0.75,
+        "n": 10,
+        "observed": 1,
+        "predicted": 0.8389910624343555,
+        "upper": 0.9
+      },
+      {
+        "lower": 0.9,
+        "n": 26,
+        "observed": 1,
+        "predicted": 0.9663321532488757,
+        "upper": 1
+      }
+    ],
+    "ece": 0.0008913869145156744
+  },
+  "restored_utc": "2026-11-18T16:42:31.676249+00:00",
+  "test": {
+    "average_precision": 0.7953132642456794,
+    "brier": 0.0004399536370951326,
+    "cost": 441,
+    "cost_per_10000": 77.42003440890419,
+    "f1": 0.7785234899328859,
+    "fn": 17,
+    "fp": 16,
+    "mean_probability": 0.0016963670267333664,
+    "positive_rate": 0.0012991116884940837,
+    "positives": 75,
+    "precision": 0.7837837837837838,
+    "prevalence": 0.001316667251852112,
+    "recall": 0.7733333333333333,
+    "roc_auc": 0.9502351445262832,
+    "rows": 56962,
+    "tn": 56871,
+    "tp": 58
+  }
+}

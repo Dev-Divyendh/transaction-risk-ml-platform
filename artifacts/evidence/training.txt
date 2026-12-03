@@ -1,0 +1,108 @@
+LogisticRegression: validation AP=0.707279, cost=369
+LinearSVC: validation AP=0.315026, cost=818
+RandomForest: validation AP=0.770843, cost=340
+XGBoost: validation AP=0.760879, cost=334
+{
+  "code_sha256_at_fit": {
+    "common.py": "b033b774bf8fc1cadc982c664b703807518b299623b272f90572473faa19d0be",
+    "data.py": "1734c224532b170200f26e65107f0a24e3a7b6d08c8157ec449255b2bdcaea37",
+    "experiment.py": "208b66cfd64a3ac19da816fff9eb083b52fcf49d88c51e848fa38a9e1da69cda",
+    "metrics.py": "8467a84bed16ba81422e202b27cdb17b95f5a78409afbaaeed1c1e9b95651e9d",
+    "models.py": "94995b3451980864fa72c2803fda4281e5f01dc2bb7be6dbf5bafa2c4c5929fa"
+  },
+  "dataset_version": "creditcard-v1-time-grouped-v1-b7efcb35a428bbe2",
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "fn_cost": 25,
+  "fp_cost": 1,
+  "frozen_utc": "2026-11-18T16:40:53.081306+00:00",
+  "git_revision": null,
+  "hashes": {
+    "comparison.json": "e80383ce6702ade6fbcf5bc81b7c848720d98eb327568a2977367b1097b675ad",
+    "example-input.parquet": "43826e2d5923debc419a5b8f23d38ec57c16436e8661159da784ef101ac546c6",
+    "model.joblib": "5393fb23aae3aab1cc9b5887a9f74da2243036b17441f0086ea2929ac5f51056",
+    "validation-LinearSVC.png": "1ab27ef8cbb106ff23a16e529f41378556a8e2f795712326b54f14019b1dfa13",
+    "validation-LogisticRegression.png": "b266481eee24d884c4afd2bc1a5211982c0da24fa760c37777a941d13af13c2f",
+    "validation-RandomForest.png": "8bac9f40de1608ad3e3180b810764181120c8667d1d3a78d67e84c7521d7517c",
+    "validation-XGBoost.png": "795bad65b55e9a60a4bd66118419fa3630e0179428e7b0046c9d12bb6aa5e278",
+    "validation-scores.parquet": "99f8dbc110df5ecb7899502ba6c93afecf2dd621b537ed911186df2e1e68c560"
+  },
+  "lock_sha256": "afcd4eaee821a4218665e1bafc81197dd49fbd3403bcedd61806b323cf409e1b",
+  "model_version": "RandomForest-8c80e5f3a4d0",
+  "partition_sha256": {
+    "test.parquet": "575f6971eed19c78b538ed692764d497d7693671f0b96ad816ad1d662b483037",
+    "train.parquet": "116cfaafb7202e577f231503756ab275449e96105a45131c918a5c3011e313ff",
+    "validation.parquet": "33fffdea78d329dd5230b7e6dcaa542fe283e2011dd8aa973cc92eed9fbeec37"
+  },
+  "policy": {
+    "cost_threshold": 0.15193677142909917,
+    "f1_threshold": 0.4049167572786556,
+    "high_threshold": 0.26080419841384556,
+    "validation_max_f1": 0.8282828282828283,
+    "validation_min_cost": 340
+  },
+  "preprocessing": "allowlist29-median-optional-standardize-v1",
+  "protocol_sha256": "cca490a5694f229ac7390c1f265f1f9635bdf65caa289f2b466559951a832530",
+  "raw_sha256": "b7efcb35a428bbe22347a05d2437d9177bab07ce61e51214a17bec584ad9496d",
+  "seed": 741,
+  "selected": "RandomForest",
+  "selection": "highest validation average precision; then cost, then name",
+  "split": {
+    "test": {
+      "first_second": 145248,
+      "last_second": 172792,
+      "rows": 56962
+    },
+    "train": {
+      "first_second": 0,
+      "last_second": 120395,
+      "rows": 170882
+    },
+    "validation": {
+      "first_second": 120396,
+      "last_second": 145247,
+      "rows": 56963
+    }
+  },
+  "train_positives": 360,
+  "validation_positives": 57,
+  "versions": {
+    "joblib": "1.5.3",
+    "mlflow": "2.22.5",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pyarrow": "18.1.0",
+    "python": "3.12.14",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}

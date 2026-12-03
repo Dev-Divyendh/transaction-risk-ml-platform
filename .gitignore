@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/raw/*/
+data/validated/*/
+data/curated/*/
+data/CURRENT.json
+data/*.lock
+artifacts/*
+!artifacts/evidence/
+mlruns/
+*.db*

@@ -1,0 +1,55 @@
+.........................................                                [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/starlette/testclient.py:45
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/starlette/testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33
+.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33
+.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33
+.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33
+.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/utils/pydantic_utils.py:33: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://pydantic.dev/docs/validation/2.14/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+    return pydantic_model_validator(mode=mode)(func)
+
+.venv/lib/python3.12/site-packages/mlflow/gateway/config.py:454
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/gateway/config.py:454: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    class Route(ConfigModel):
+
+.venv/lib/python3.12/site-packages/mlflow/types/chat.py:162
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/types/chat.py:162: PydanticDeprecatedSince20: `min_items` is deprecated and will be removed, use `min_length` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    stop: Optional[list[str]] = Field(None, min_items=1)
+
+.venv/lib/python3.12/site-packages/mlflow/types/chat.py:216
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/types/chat.py:216: PydanticDeprecatedSince20: `min_items` is deprecated and will be removed, use `min_length` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    messages: list[ChatMessage] = Field(..., min_items=1)
+
+.venv/lib/python3.12/site-packages/mlflow/types/chat.py:217
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/types/chat.py:217: PydanticDeprecatedSince20: `min_items` is deprecated and will be removed, use `min_length` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    tools: Optional[list[ChatTool]] = Field(None, min_items=1)
+
+tests/test_workflow.py::test_mlflow_register_reload_retry
+  /workspace/scratch/013773667c5e/rebuilt/transaction-risk-ml-platform/.venv/lib/python3.12/site-packages/mlflow/models/model.py:365: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    self.utc_time_created = str(utc_time_created or datetime.utcnow())
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.14-final-0 _______________
+
+Name                              Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------------------
+src/risk_platform/__init__.py         0      0      0      0   100%
+src/risk_platform/api.py             58      0      0      0   100%
+src/risk_platform/batch.py           41      2      8      2    92%   31, 64
+src/risk_platform/cli.py             42      5     12      2    87%   29-34, 36
+src/risk_platform/common.py          60      1      8      1    97%   39
+src/risk_platform/data.py           128      2     44      2    98%   111, 150
+src/risk_platform/experiment.py     132      3     20      3    96%   121, 131, 242
+src/risk_platform/metrics.py         55      1     12      1    97%   20
+src/risk_platform/models.py          95      2     26      2    97%   73, 141
+src/risk_platform/monitor.py        110      3     48      3    96%   77, 174, 209
+src/risk_platform/tracking.py        83      1     12      1    98%   61
+-----------------------------------------------------------------------------
+TOTAL                               804     20    190     17    96%
+Coverage JSON written to file artifacts/evidence/coverage.json
+41 passed, 11 warnings in 10.76s

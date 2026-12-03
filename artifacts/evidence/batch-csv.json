@@ -1,0 +1,11 @@
+{
+  "batch_id": "b102f4efb52b5656571fb35d63fecda53c4c29485539e5c2e3f86a4265f473da",
+  "created_utc": "2026-11-18T16:50:28.361330+00:00",
+  "hashes": {
+    "scores.csv": "741fe347f764038e1cbb0651e346d337ec83dd0074ce9f3777830ae8c340da2b"
+  },
+  "input_sha256": "9150ecfd840b4259718233885e167823f337b047fba742d4bfdf8e9cbbaddad7",
+  "model_version": "RandomForest-8c80e5f3a4d0",
+  "output": "artifacts/batches/b102f4efb52b5656571fb35d63fecda53c4c29485539e5c2e3f86a4265f473da/scores.csv",
+  "rows": 8
+}

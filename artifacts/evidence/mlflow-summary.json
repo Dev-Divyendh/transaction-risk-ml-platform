@@ -1,0 +1,24 @@
+{
+  "experiment": "temporal-transaction-risk",
+  "experiment_id": "968232359280750926",
+  "holdout_artifacts": [
+    "freeze.json",
+    "model",
+    "plots",
+    "problem-and-protocol.md",
+    "report.json",
+    "split.json",
+    "training-source-hashes.json"
+  ],
+  "holdout_run": "943ff35c08014046aa9760669a14ea15",
+  "max_abs_probability_delta": 0.0,
+  "model_version": "RandomForest-8c80e5f3a4d0",
+  "registered_model": "models:/TransactionRiskProbability/1",
+  "registry_reload_rows": 8,
+  "validation_runs": {
+    "LinearSVC": "32fce7077d9c4bfc8e685a9033f60710",
+    "LogisticRegression": "cab665cee94f4075b3c3385c17208963",
+    "RandomForest": "e56de02fc9e24d7db373867b2b3949fb",
+    "XGBoost": "608af33045c543bf98480e92e3b35041"
+  }
+}
